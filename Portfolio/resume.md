@@ -1,5 +1,5 @@
 # YOUR NAME
-City, Country | your.email@example.com | linkedin.com/in/your-handle | github.com/garima3100
+City, Country |Garima Sharma| gars255728@gmail.com | linkedin.com/in/your-handle | github.com/garima3100
 
 ## Summary
 Beginner developer skilled in Linux, Bash scripting, Git/GitHub and Python API integration, seeking an internship in software development.
@@ -14,7 +14,5 @@ Linux (CLI, permissions, processes) | Bash | Python | Git & GitHub | REST APIs /
 - Documented work in Markdown with version control via Git
 
 ## Education
-Your Degree, Your College - Expected Year
+B.tech cse core student, K R Mangalam University (1st year)
 
-## Certifications / Achievements
-- (add yours)
