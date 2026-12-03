@@ -1,0 +1,143 @@
+Linux command outputs - generated Thu Dec  3 03:12:10 PM UTC 2026
+
+===== $ whoami =====
+root
+
+===== $ hostname =====
+a08aa5885a17
+
+===== $ uname -a =====
+Linux a08aa5885a17 6.6.159+ #1 SMP Thu Oct 22 03:07:54 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+===== $ cat /etc/os-release =====
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+
+===== $ uptime =====
+ 15:12:10 up 3 min,  0 user,  load average: 0.41, 0.42, 0.18
+
+===== $ date =====
+Thu Dec  3 03:12:10 PM UTC 2026
+
+===== $ pwd =====
+/content/DeveloperPortfolio
+
+===== $ ls -la =====
+total 36
+drwxr-xr-x 8 root root 4096 Dec  3 15:12 .
+drwxr-xr-x 1 root root 4096 Dec  3 15:12 ..
+drwxr-xr-x 2 root root 4096 Dec  3 15:12 API
+drwxr-xr-x 8 root root 4096 Dec  3 15:12 .git
+drwxr-xr-x 2 root root 4096 Dec  3 15:12 Linux
+drwxr-xr-x 2 root root 4096 Dec  3 15:12 Portfolio
+-rw-r--r-- 1 root root 1419 Dec  3 15:12 README.md
+drwxr-xr-x 2 root root 4096 Dec  3 15:12 Screenshots
+drwxr-xr-x 2 root root 4096 Dec  3 15:12 ShellScripts
+
+===== $ df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         108G   85M  108G   1% /
+tmpfs            64M     0   64M   0% /dev
+shm             5.7G     0  5.7G   0% /dev/shm
+/dev/root       2.0G  1.3G  710M  65% /usr/sbin/docker-init
+tmpfs           6.4G   76K  6.4G   1% /var/colab
+/dev/sda1       114G  925M  114G   1% /kaggle/input
+tmpfs           6.4G     0  6.4G   0% /proc/acpi
+tmpfs           6.4G     0  6.4G   0% /proc/scsi
+tmpfs           6.4G     0  6.4G   0% /sys/firmware
+
+===== $ free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:            12Gi       1.1Gi       9.1Gi       2.4Mi       2.7Gi        11Gi
+Swap:             0B          0B          0B
+
+===== $ lscpu =====
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+CPU family:                              6
+Model:                                   79
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+Socket(s):                               1
+Stepping:                                0
+BogoMIPS:                                4399.99
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat md_clear arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               32 KiB (1 instance)
+L1i cache:                               32 KiB (1 instance)
+L2 cache:                                256 KiB (1 instance)
+L3 cache:                                55 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0,1
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Vulnerable
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+Vulnerability Mds:                       Vulnerable; SMT Host state unknown
+Vulnerability Meltdown:                  Vulnerable
+Vulnerability Mmio stale data:           Vulnerable
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Vulnerable
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers
+Vulnerability Spectre v2:                Vulnerable; IBPB: disabled; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Vulnerable
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Vulnerable
+Vulnerability Vmscape:                   Not affected
+
+===== $ ps aux --sort=-%mem | head -n 10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         640 14.6  1.2 1694668 165048 ?      Sl   15:11   0:02 node /datalab/web/pyright/pyright-langserver.js --stdio --cancellationReceive=file:0731fd5d90edbcc95e846008dd60ba36bb81359a9b
+root         100  6.2  1.2 666844 162836 ?       Sl   15:09   0:08 /usr/bin/python3 /usr/local/bin/jupyter-server --debug --transport="ipc" --ip=172.28.0.12 --ServerApp.token= --port=9000 --FileContentsManager.root_dir=/ --FileContentsManager.allow_hidden=True --ServerApp.log_format="|%(levelname)s|%(message)s" --ServerApp.iopub_data_rate_limit=1e10 --MappingKernelManager.root_dir=/content
+root         433  2.6  0.7 691616 105648 ?       Ssl  15:11   0:01 /usr/bin/python3 -m colab_kernel_launcher -f /root/.local/share/jupyter/runtime/kernel-dd9736a2-970d-4cb7-8d5c-d8d9a95b2938.json
+root          70  2.4  0.5 101036 78120 ?        S    15:09   0:03 python3 /usr/local/bin/colab-fileshim.py
+root           7  0.7  0.5 1324296 71508 ?       Sl   15:09   0:01 /tools/node/bin/node /datalab/web/app.js
+root          12  0.1  0.2 1352596 34160 ?       Sl   15:09   0:00 /usr/colab/bin/kernel_manager_proxy --listen_port=6000 --target_port=9000 --logtostderr --listen_host=172.28.0.12 --target_host=172.28.0.12 --tunnel_background_save_url=https://colab.research.google.com/tun/m/cc48301118ce562b961b3c22d803539adc1e0c19/m-s-use1b12-19vusdyo0j58b --tunnel_background_save_delay=10s --tunnel_periodic_background_save_frequency=30m0s --enable_output_coalescing=true --output_coalescing_required=true --use_oneplatform_for_bg_save=true
+root         634  0.2  0.1 1275324 18444 ?       Sl   15:11   0:00 /usr/colab/bin/language_service -- node /datalab/web/pyright/pyright-langserver.js --stdio --cancellationReceive=file:0731fd5d90edbcc95e846008dd60ba36bb81359a9b
+root          84  0.0  0.0  12024  7820 ?        S    15:09   0:00 sshd: /usr/sbin/sshd -D -e -o LogLevel=ERROR [listener] 0 of 1-1 startups
+root         742  0.0  0.0  10892  4460 ?        R    15:12   0:00 ps aux --sort=-%mem
+
+===== $ ip addr =====
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+7: eth0@if8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether 02:42:ac:1c:00:0c brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet 172.28.0.12/16 brd 172.28.255.255 scope global eth0
+       valid_lft forever preferred_lft forever
+
+===== $ echo $SHELL =====
+/bin/bash
+
+===== $ mkdir -p /tmp/lab_demo && touch /tmp/lab_demo/a.txt && ls -l /tmp/lab_demo =====
+total 0
+-rw-r--r-- 1 root root 0 Dec  3 15:12 a.txt
+
+===== $ chmod 755 /tmp/lab_demo/a.txt && ls -l /tmp/lab_demo/a.txt =====
+-rwxr-xr-x 1 root root 0 Dec  3 15:12 /tmp/lab_demo/a.txt
+
+===== $ grep -c bash /etc/passwd =====
+2
